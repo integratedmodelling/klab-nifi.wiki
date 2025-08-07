@@ -6,4 +6,4 @@ Needless to say, a lot of Organizations are using Apache Nifi, which is stable, 
 
 There are some Standara Apache Nifi Controllers, Processors etc. and new ones can also be created in Java, and from until very recently in Python as well.
 
-Here, we would be documenting how a Technology such as Apache Nifi, can be used to interact with k.LAB!
+Here, we would be documenting how a Technology such as Apache Nifi, can be used to interact with k.LAB 1.0!
